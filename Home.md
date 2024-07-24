@@ -2,7 +2,7 @@
 
 For now the wiki will be used to coordinate project planning and testing.
 
-* [What's Next](https://github.com/INN-SFU/Data-Portal/wiki/Next-Steps%3F)
+* [Next Steps](https://github.com/INN-SFU/Data-Portal/wiki/Next-Steps%3F)
     * [Timeline](https://github.com/INN-SFU/Data-Portal/wiki/Next-Steps%3F#timeline)
     * [To Be Implemented](https://github.com/INN-SFU/Data-Portal/wiki/Next-Steps%3F#to-be-implemented)
 * [The Platform]()
