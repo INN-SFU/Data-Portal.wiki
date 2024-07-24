@@ -1,6 +1,4 @@
-## What's Next?
-
-### To Be Implemented
+# To Be Implemented
 The following have been identified as areas in need of development to reach a first version of a fully developed final product:
 
 1.  UI/UX Development
