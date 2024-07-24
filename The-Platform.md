@@ -12,7 +12,7 @@ Here is a high level outline of the primitive/fundamental service endpoints.
 
 ## Asset Administrator Endpoints (`admin.py`)
 
-The [admin endpoints](https://github.com/INN-SFU/Data-Portal/blob/main/api/v0_1/endpoints/admin.py) provide functionality for managing users and their access policies. These endpoints are protected and only accessible by users with administrative privileges.
+The [admin endpoints](https://github.com/INN-SFU/Data-Portal/blob/main/api/v0_1/endpoints/service/admin.py) provide functionality for managing users and their access policies. These endpoints are protected and only accessible by users with administrative privileges.
 
 - **User Management**
   - **Get User Information**: Retrieve information about a specific user or list all users.
@@ -30,7 +30,7 @@ The [admin endpoints](https://github.com/INN-SFU/Data-Portal/blob/main/api/v0_1/
 
 ## User Endpoints (`user.py`)
 
-The user endpoints provide functionality for users to interact with their files and folders. These endpoints require user authentication and are designed to facilitate file uploads, downloads, and listing of user assets.
+The [user endpoints](https://github.com/INN-SFU/Data-Portal/blob/main/api/v0_1/endpoints/service/user.py) provide functionality for users to interact with their files and folders. These endpoints require user authentication and are designed to facilitate file uploads, downloads, and listing of user assets.
 
 - **General and User Endpoints**
   - **List Assets**: Retrieve a list of all assets available to the authenticated user.
