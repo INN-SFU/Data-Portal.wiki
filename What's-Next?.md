@@ -8,7 +8,7 @@ The above essential components 1-3, ***need to be completed no later than the en
 
 (calendar date order not to scale)
 
-This is because the stake holder most exposed to the failure of a past due first version, the *Institute for Neuroscience and Neurotechnology*, has significant strategic timelines dependent on the ***October Annual Research Platforms and Proposals Application*** which requires the demonstration of a viable first version. 
+This is because the stake holder most exposed to the failure of a past due first version, the [*Institute for Neuroscience and Neurotechnology*](https://www.sfu.ca/neuro-institute.html), has significant strategic timelines dependent on the ***October Annual Research Platforms and Proposals Application*** which requires the demonstration of a viable first version. 
 
 ## To Be Implemented
 The following have been identified as areas in need of development to reach a first version of a fully developed final product:
