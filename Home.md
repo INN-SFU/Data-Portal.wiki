@@ -3,9 +3,4 @@
 For now the wiki will be used to coordinate project planning and testing.
 
 * [Next Steps](https://github.com/INN-SFU/Data-Portal/wiki/Next-Steps)
-    * [Timeline](https://github.com/INN-SFU/Data-Portal/wiki/Next-Steps#timeline)
-    * [To Be Implemented](https://github.com/INN-SFU/Data-Portal/wiki/Next-Steps#to-be-implemented)
-* [The Platform]()
-    * [Introduction](https://github.com/INN-SFU/Data-Portal/wiki/The-Platform#introduction)
-    * [The API](https://github.com/INN-SFU/Data-Portal/wiki/The-Platform#the-api) 
-    * [Application Core](https://github.com/INN-SFU/Data-Portal/wiki/The-Platform#application-core)
+* [The Platform](https://github.com/INN-SFU/Data-Portal/wiki/The-Platform)
