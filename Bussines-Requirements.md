@@ -10,4 +10,4 @@ The following cover the "business" needs for the platform regarding the followin
 
 ## How Much
 
-### Where
+## Where
