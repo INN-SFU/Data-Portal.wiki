@@ -8,6 +8,8 @@ The following have been identified as areas in need of development to reach a fi
 
 *Additional developer(s) with expertise in these areas will be needed to meet project timelines.*
 
+A completed prototype will achieve 1 and 2.
+
 Following these fundamental areas a fourth development goal should be targeted post initial release:
 
 4. Scaling optimizations.
